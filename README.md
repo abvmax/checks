@@ -1,6 +1,6 @@
 # addChecks
 
-Ссылка на приложение: https://abvmax.github.io/checks/
+Ссылка на приложение: https://checks.abvmax.ru/
 
 Технологии: React + TypeScript + WebPack
 
