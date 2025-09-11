@@ -2,7 +2,8 @@
 
 Ссылка на приложение: https://checks.abvmax.ru/
 
-Технологии: React + TypeScript + WebPack
+Технологии: Vanila JS
+Сборщик: WebPack
 
 Запуск проекта:
 
