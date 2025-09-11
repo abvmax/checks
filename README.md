@@ -2,7 +2,7 @@
 
 Ссылка на приложение: https://checks.abvmax.ru/
 
-Технологии: Vanila JS
+Технологии: Vanila JS  
 Сборщик: WebPack
 
 Запуск проекта:
